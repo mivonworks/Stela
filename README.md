@@ -10,7 +10,7 @@ a model of Apple silicon hardware. Stela currently presents itself as an M2 Mac 
 > [!WARNING]
 Stela is still in development. It is slow and still may not boot on supported hardware. Fixes are on the way, please submit a GitHub Issue with your boot logs if you encounter an error!
 
-> **Note:** This project is a community fork and continuation of the archived [tylertms/Stela](https://github.com) repository. It is independently maintained and not affiliated with the original author.
+> **Note:** This project is a community fork and continuation of the archived [tylertms/Stela](https://github.com/tylertms/Stela) repository. It is independently maintained and not affiliated with the original author.
 ## Translator
 
 An ahead-of-time and just-in-time compiler translates arm64e code to x86-64.
